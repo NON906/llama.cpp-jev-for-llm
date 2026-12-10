@@ -1,6 +1,6 @@
 # llama.cpp with Jev API
 
-**[llama.cppオリジナルのREADMEはこちら](README_original.md)**
+**[llama.cppオリジナルのREADMEはこちら](README.md#original)**
 
 ## 概要
 
